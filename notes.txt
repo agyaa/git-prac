@@ -16,3 +16,9 @@ wait i forgot how to clone
 6. for cloning- "git clone https://github.com/USERNAME/<repository_name>.git
 
 done :]
+
+7. "git commit --amend -m "better message"" to change the message in the last commit
+8. present tense and short (messages)
+9. git log, git log --oneline, git log -3
+10. git log --stat
+11. git log --oneline --graph (:o)
