@@ -22,3 +22,8 @@ done :]
 9. git log, git log --oneline, git log -3
 10. git log --stat
 11. git log --oneline --graph (:o)
+
+adding a line to check git diff
+12. git diff = changes you havent staged
+13. git diff --staged = changes you have staged
+14. git diff <filename>
