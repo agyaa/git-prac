@@ -5,6 +5,7 @@ big picture
 2. edit, check ("add" or "diff"), "commit", "push"
 3. undo/better stuff- git restore (--staged) <filename>, git commit --amend -m "better message"
 4. looking- git log (--oneline, --graph, -3)
+5. pull before you start working, push when you're done (use with your own discretion, doesnt need to be the exact same if youre using the same device everytime ofc (dont need to keep pulling na))
 ---------------------------------------------------------------------------------------------
 
 heres what ive learned so far
