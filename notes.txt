@@ -3,7 +3,8 @@ practice notes
 big picture
 1. 4 places for code to be
 2. edit, check ("add" or "diff"), "commit", "push"
-
+3. undo/better stuff- git restore (--staged) <filename>, git commit --amend -m "better message"
+4. looking- git log (--oneline, --graph, -3)
 ---------------------------------------------------------------------------------------------
 
 heres what ive learned so far
