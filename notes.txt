@@ -1,5 +1,11 @@
 practice notes
 
+big picture
+1. 4 places for code to be
+2. edit, check ("add" or "diff"), "commit", "push"
+
+---------------------------------------------------------------------------------------------
+
 heres what ive learned so far
 1. working directory, staging area, commited, pushed
 2. make the changes you want, do git status to find what all different stages the differentparts of the repo are in, do "git add <file name or .>" to stage, do git push, now its in local git, still dk how to make it on online git 🤔
