@@ -1,1 +1,18 @@
 practice notes
+
+heres what ive learned so far
+1. working directory, staging area, commited, pushed
+2. make the changes you want, do git status to find what all different stages the differentparts of the repo are in, do "git add <file name or .>" to stage, do git push, now its in local git, still dk how to make it on online git 🤔
+3. when you do git status, there are differnt possible stages a file can be in like- 
+    a. unchanged
+    b. changed and not added (not staged)
+    c. staged but not committed
+
+whatelseee jmmm
+4. when you do just "git commit" instead of "git commit -m "something"", it opens atext editor for you to describe why the commit was mafe
+5. when you make a commit, it stores a snapshot of all the files at that time, all, even if a certain file doesnt have any changes in it. this works cause, when a file doesnt have any changes in it, this new snapshot wala version of it just points to the older version, while the first snapshot has the actual file, so file, ptr, ptr.. till a chnage is made
+thats all for now :]
+wait i forgot how to clone
+6. for cloning- "git clone https://github.com/USERNAME/<repository_name>.git
+
+done :]
