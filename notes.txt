@@ -6,6 +6,9 @@ big picture
 3. undo/better stuff- git restore (--staged) <filename>, git commit --amend -m "better message"
 4. looking- git log (--oneline, --graph, -3)
 5. pull before you start working, push when you're done (use with your own discretion, doesnt need to be the exact same if youre using the same device everytime ofc (dont need to keep pulling na))
+6. when pushing, if git says no cause remote contains work you dont have locally, its cause some changes were made that your computer doesnt have, so pull and then push. if pull opens a text editor asking for a merge message, (esc+:wq) then enter to accept the deafult
+7. committing saves to the .git folder locally, so push often
+
 ---------------------------------------------------------------------------------------------
 
 heres what ive learned so far
